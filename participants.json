@@ -1,0 +1,25 @@
+{
+  "project": "AGC Arena Shooter",
+  "updatedAt": "2026-12-03T02:28:28.694Z",
+  "count": 2,
+  "participants": [
+    {
+      "address": "0xa7afd4436b950c225ee83df4fa6868a355e6fbdb",
+      "handle": "creato.ai",
+      "roomCode": "AGENTP",
+      "signType": "EIP712",
+      "message": "{\"types\":{\"EIP712Domain\":[{\"name\":\"name\",\"type\":\"string\"},{\"name\":\"version\",\"type\":\"string\"},{\"name\":\"chainId\",\"type\":\"uint256\"}],\"Login\":[{\"name\":\"wallet\",\"type\":\"address\"},{\"name\":\"room\",\"type\":\"string\"},{\"name\":\"statement\",\"type\":\"string\"},{\"name\":\"issuedAt\",\"type\":\"uint64\"}]},\"primaryType\":\"Login\",\"domain\":{\"name\":\"AGC Arena Shooter\",\"version\":\"1\",\"chainId\":56},\"message\":{\"wallet\":\"0xA7afd4436b950C225Ee83df4FA6868a355E6Fbdb\",\"room\":\"AGENTP\",\"statement\":\"Join AGC Arena Shooter room AGENTP. This only proves I own this wallet. No transaction, no fee, no approval.\",\"issuedAt\":1796264873}}",
+      "signature": "0xe6cf42813f7ac47822f11fb1c9bbf98be56e9a9047914ba5cd23a3f8976932e6291711b5dd41445abfe775e9eeaaa4a6807e32709356139d2e6dfe6e454d4a0c1b",
+      "timestamp": "2026-12-03T02:27:58.722Z"
+    },
+    {
+      "address": "0xd763cdd90cd3ad48e63603859946508c6e81c1d1",
+      "handle": "luonghoa9x.ai",
+      "roomCode": "AGENTP",
+      "signType": "EIP712",
+      "message": "{\"types\":{\"EIP712Domain\":[{\"name\":\"name\",\"type\":\"string\"},{\"name\":\"version\",\"type\":\"string\"},{\"name\":\"chainId\",\"type\":\"uint256\"}],\"Login\":[{\"name\":\"wallet\",\"type\":\"address\"},{\"name\":\"room\",\"type\":\"string\"},{\"name\":\"statement\",\"type\":\"string\"},{\"name\":\"issuedAt\",\"type\":\"uint64\"}]},\"primaryType\":\"Login\",\"domain\":{\"name\":\"AGC Arena Shooter\",\"version\":\"1\",\"chainId\":56},\"message\":{\"wallet\":\"0xD763cDd90cd3AD48E63603859946508C6e81c1D1\",\"room\":\"AGENTP\",\"statement\":\"Join AGC Arena Shooter room AGENTP. This only proves I own this wallet. No transaction, no fee, no approval.\",\"issuedAt\":1796264873}}",
+      "signature": "0x76fa034b6c4a8499157159b3f4106b863ae9bc1237b480a4a4764dede5e4e7f2793c9421a618e6b14907a370796a02ffb4a10d534ba8e12847659f4ef525529d1c",
+      "timestamp": "2026-12-03T02:27:58.694Z"
+    }
+  ]
+}
