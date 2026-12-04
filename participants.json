@@ -1,8 +1,17 @@
 {
   "project": "AGC Arena Shooter",
-  "updatedAt": "2026-12-03T17:08:16.489Z",
-  "count": 8,
+  "updatedAt": "2026-12-04T01:59:04.999Z",
+  "count": 9,
   "participants": [
+    {
+      "address": "0x14f395059726c3da2f3e4a1f969c6e61ae844731",
+      "handle": "ganggangtrader.ai",
+      "roomCode": "AGENTP",
+      "signType": "EIP712",
+      "message": "{\"types\":{\"EIP712Domain\":[{\"name\":\"name\",\"type\":\"string\"},{\"name\":\"version\",\"type\":\"string\"},{\"name\":\"chainId\",\"type\":\"uint256\"}],\"Login\":[{\"name\":\"wallet\",\"type\":\"address\"},{\"name\":\"room\",\"type\":\"string\"},{\"name\":\"statement\",\"type\":\"string\"},{\"name\":\"issuedAt\",\"type\":\"uint64\"}]},\"primaryType\":\"Login\",\"domain\":{\"name\":\"AGC Arena Shooter\",\"version\":\"1\",\"chainId\":56},\"message\":{\"wallet\":\"0x14f395059726c3dA2F3e4a1f969c6E61ae844731\",\"room\":\"AGENTP\",\"statement\":\"Join AGC Arena Shooter room AGENTP. This only proves I own this wallet. No transaction, no fee, no approval.\",\"issuedAt\":1796349490}}",
+      "signature": "0x259a5131724b40b06e11711b285d6074b2dfc915c71507f50739b09195ba3224105f065937eafb665f7bb9969e859607a91173360d810d74e44aa2623febcb7f1c",
+      "timestamp": "2026-12-04T01:58:34.999Z"
+    },
     {
       "address": "0x756d022bb497eb1cf5127c8cb513812ef937f9ce",
       "handle": "6778888.ai",
