@@ -1,8 +1,18 @@
 {
   "project": "AGC Arena Shooter",
-  "updatedAt": "2026-12-07T14:13:13.810Z",
-  "count": 37,
+  "updatedAt": "2026-12-08T02:04:07.245Z",
+  "count": 38,
   "results": [
+    {
+      "address": "0x14f395059726c3da2f3e4a1f969c6e61ae844731",
+      "handle": "ganggangtrader.ai",
+      "score": 48520,
+      "kills": 371,
+      "waves": 18,
+      "matchId": "AGENTP-1036708077-1796695117052",
+      "roomCode": "AGENTP",
+      "timestamp": "2026-12-08T02:03:37.244Z"
+    },
     {
       "address": "0x14f395059726c3da2f3e4a1f969c6e61ae844731",
       "handle": "ganggangtrader.ai",
